@@ -1,0 +1,19 @@
+h1{
+    color:darkblue
+}
+
+button{
+    background-color: rgb(195, 151, 236);
+    color: rgb(221, 70, 201);
+    padding:20px 30px ;
+    margin-top: 200px;
+    margin-left: 100px;
+}
+.div1{
+    background-color: cadetblue;
+    height: 160%%;
+    width:60% ;
+    padding:30px;
+    border:15px dotted blue  ;
+    
+}
